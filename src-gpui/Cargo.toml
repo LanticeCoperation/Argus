@@ -58,7 +58,7 @@ digest = { version = "0.11", features = ["mac"] }
 [target.'cfg(windows)'.dependencies]
 gpui_windows = { package = "gpui_platform_windows", version = "=0.3.0", default-features = false, features = ["d3d11"] }
 # Not used directly, as `digest` above.
-windows-sys = { version = "0.61.2", features = ["Win32_System_SystemServices"] }
+windows-sys = { version = "0.61.2", features = ["Win32_System_Console", "Win32_System_SystemServices"] }
 
 [dev-dependencies]
 argus-fuzz = { path = "../crates/argus-fuzz" }
